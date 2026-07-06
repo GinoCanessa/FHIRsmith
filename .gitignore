@@ -57,3 +57,6 @@ coverage/
 .claude/
 
 private/
+
+# dev-* skill scratch output (dev-request / dev-report / dev-plan / dev-do / dev-review)
+scratch/
